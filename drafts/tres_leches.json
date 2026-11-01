@@ -1,0 +1,94 @@
+{
+  "title": "tres leches",
+  "description": "airy sponge soaked in three milks, whipped cream on top",
+  "category": "desserts",
+  "tags": "cake, mexican, dessert, milk, sponge",
+  "prep_time": "30 minutes",
+  "cook_time": "30 minutes",
+  "inactive_time": "4 hours",
+  "total_time": "5 hours",
+  "yields": "12 servings",
+  "equipment": [
+    "9x13 pan",
+    "stand mixer or hand mixer",
+    "kitchen scale"
+  ],
+  "ingredients": [
+    {
+      "group": "cake",
+      "items": [
+        {"qty": 150, "unit": "g", "item": "all purpose flour"},
+        {"qty": 1.5, "unit": "t", "item": "baking powder"},
+        {"qty": "1/4", "unit": "t", "item": "salt"},
+        {"qty": 5, "item": "eggs", "prep": "separated, room temperature"},
+        {"qty": 200, "unit": "g", "item": "sugar", "prep": "divided"},
+        {"qty": 80, "unit": "g", "item": "whole milk"},
+        {"qty": 1, "unit": "t", "item": "vanilla extract"}
+      ]
+    },
+    {
+      "group": "milk soak",
+      "items": [
+        {"qty": 14, "unit": "oz", "item": "sweetened condensed milk"},
+        {"qty": 12, "unit": "oz", "item": "evaporated milk"},
+        {"qty": "1/2", "unit": "C", "item": "heavy cream"},
+        {"qty": 1, "unit": "T", "item": "bourbon", "prep": "optional"}
+      ]
+    },
+    {
+      "group": "topping",
+      "items": [
+        {"qty": 2, "unit": "C", "item": "heavy cream", "prep": "cold"},
+        {"qty": 3, "unit": "T", "item": "powdered sugar"},
+        {"qty": 1, "unit": "t", "item": "vanilla extract"},
+        {"item": "cinnamon", "prep": "for dusting"},
+        {"item": "strawberries", "prep": "sliced, optional"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "cake",
+      "directions": [
+        "Preheat the oven to 350°F. Butter a 9x13 pan.",
+        {
+          "step": "Whisk the flour, baking powder, and salt.",
+          "ingredients": [0, 1, 2]
+        },
+        {
+          "step": "Beat the yolks with 150 g of the sugar on high for 3-4 minutes until pale and thick. Beat in the milk and vanilla. Fold in the flour mixture.",
+          "ingredients": [3, {"index": 4, "qty": 150, "unit": "g"}, 5, 6]
+        },
+        {
+          "step": "In a clean bowl, beat the whites to soft peaks, add the remaining 50 g sugar, and beat to stiff peaks. Fold into the batter in three additions, keeping as much air as you can.",
+          "ingredients": [{"index": 4, "qty": 50, "unit": "g"}]
+        },
+        "Spread into the pan and bake 25-30 minutes, until golden and a toothpick comes out clean. Cool 15 minutes."
+      ]
+    },
+    {
+      "group": "milk soak",
+      "directions": [
+        {
+          "step": "Whisk the condensed milk, evaporated milk, cream, and bourbon.",
+          "ingredients": [0, 1, 2, 3]
+        },
+        "Poke the cake all over with a fork, about every inch. Pour the milk mixture over slowly, letting it soak in before adding more. Cover and refrigerate at least 4 hours, ideally overnight."
+      ]
+    },
+    {
+      "group": "topping",
+      "directions": [
+        {
+          "step": "Whip the cream, powdered sugar, and vanilla to medium-stiff peaks. Spread over the cold cake. Dust with cinnamon and top with strawberries.",
+          "ingredients": [0, 1, 2, 3, 4]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: separated-egg sponge vs a butter cake, how much soak the cake takes before it pools (some pooling is fine), bourbon vs rum vs none, overnight vs 4 hours.",
+    "Skip the strawberries and spoon [strawberry habanero jam](recipes/strawberry_habanero_jam) over each slice."
+  ],
+  "created_at": "2026-10-22"
+}

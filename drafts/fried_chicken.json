@@ -1,0 +1,91 @@
+{
+  "title": "fried chicken",
+  "description": "buttermilk brined, double seasoned, fried in a dutch oven",
+  "category": "mains",
+  "tags": "chicken, fried, buttermilk, southern",
+  "prep_time": "30 minutes",
+  "cook_time": "45 minutes",
+  "inactive_time": "4 hours",
+  "total_time": "5 hours 15 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "dutch oven",
+    "thermometer",
+    "wire rack",
+    "sheet pan"
+  ],
+  "ingredients": [
+    {
+      "group": "brine",
+      "items": [
+        {"qty": 3.5, "unit": "lb", "item": "chicken pieces", "prep": "bone-in thighs, drumsticks, and breasts halved crosswise"},
+        {"qty": 2, "unit": "C", "item": "buttermilk"},
+        {"qty": 2, "unit": "T", "item": "hot sauce"},
+        {"qty": 1, "unit": "T", "item": "kosher salt"},
+        {"qty": 1, "unit": "t", "item": "black pepper"},
+        {"qty": 1, "unit": "t", "item": "garlic powder"}
+      ]
+    },
+    {
+      "group": "dredge",
+      "items": [
+        {"qty": 2, "unit": "C", "item": "all purpose flour"},
+        {"qty": "1/4", "unit": "C", "item": "cornstarch"},
+        {"qty": 1, "unit": "T", "item": "kosher salt"},
+        {"qty": 2, "unit": "t", "item": "black pepper"},
+        {"qty": 1, "unit": "T", "item": "paprika"},
+        {"qty": 1, "unit": "t", "item": "garlic powder"},
+        {"qty": 1, "unit": "t", "item": "onion powder"},
+        {"qty": 1, "unit": "t", "item": "cayenne"},
+        {"qty": 1, "unit": "t", "item": "baking powder"}
+      ]
+    },
+    {
+      "group": "frying",
+      "items": [
+        {"qty": 2, "unit": "L", "item": "peanut oil", "prep": "or vegetable oil"},
+        {"item": "kosher salt", "prep": "for finishing"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "brine",
+      "directions": [
+        {
+          "step": "Whisk the buttermilk, hot sauce, salt, pepper, and garlic powder in a large bowl or zip bag. Add the chicken, turn to coat, and refrigerate 4-24 hours.",
+          "ingredients": [0, 1, 2, 3, 4, 5]
+        }
+      ]
+    },
+    {
+      "group": "dredge",
+      "directions": [
+        {
+          "step": "Whisk the dredge ingredients in a wide shallow bowl. Drizzle in 3 T of the buttermilk brine and work it in with your fingers to make small shaggy clumps.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6, 7, 8]
+        },
+        "Lift the chicken out one piece at a time, let the excess drip off, and press firmly into the dredge on all sides. Set on a wire rack over a sheet pan and rest 15-20 minutes so the coating hydrates and sticks."
+      ]
+    },
+    {
+      "group": "frying",
+      "directions": [
+        {
+          "step": "Heat at least 2 inches of oil in a dutch oven to 350°F.",
+          "ingredients": [0]
+        },
+        "Fry 3-4 pieces at a time, keeping the oil between 300°F and 325°F and turning every few minutes, until deep golden and the internal temperature reads 165°F for thighs and drumsticks (12-15 minutes) or 155°F for breasts (10-12 minutes).",
+        {
+          "step": "Drain on a clean wire rack and salt immediately. Hold in a 200°F oven while frying the remaining batches.",
+          "ingredients": [1]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: single vs double dredge, cornstarch ratio, dredge rest time, starting oil temperature (325°F vs 350°F).",
+    "Toss the finished chicken in the hot honey sauce from [hot honey chicken breast](recipes/hot_honey_chicken_breast)."
+  ],
+  "created_at": "2026-10-22"
+}

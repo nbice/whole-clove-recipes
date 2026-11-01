@@ -1,0 +1,47 @@
+{
+  "title": "pan seared salmon",
+  "description": "crisp skin, butter basted, pulled at medium-rare",
+  "category": "mains",
+  "tags": "salmon, seafood, fish, pan seared",
+  "prep_time": "20 minutes",
+  "cook_time": "10 minutes",
+  "inactive_time": "",
+  "total_time": "30 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "stainless or cast iron skillet",
+    "fish spatula",
+    "thermometer"
+  ],
+  "ingredients": [
+    {"qty": 4, "item": "salmon fillets", "prep": "6 oz each, skin on"},
+    {"item": "kosher salt"},
+    {"item": "black pepper"},
+    {"qty": 2, "unit": "T", "item": "neutral oil", "prep": "high smoke point"},
+    {"qty": 2, "unit": "T", "item": "butter"},
+    {"qty": 2, "item": "garlic cloves", "prep": "smashed"},
+    {"qty": 3, "item": "thyme sprigs", "prep": "or dill, optional"},
+    {"qty": 1, "item": "lemon", "prep": "halved"}
+  ],
+  "amount_variations": ["0.5x"],
+  "directions": [
+    {
+      "step": "Pat the fillets very dry. Season the skin side with salt and the flesh side with salt and pepper. Rest at room temperature 15 minutes, then pat dry again.",
+      "ingredients": [0, 1, 2]
+    },
+    {
+      "step": "Heat the oil in a skillet over medium-high until shimmering. Lay the fillets in skin side down, pressing each with a fish spatula for 20 seconds so the skin stays flat.",
+      "ingredients": [3]
+    },
+    "Cook without moving for 5-7 minutes, until the skin releases easily and the flesh looks opaque 3/4 of the way up the side.",
+    {
+      "step": "Flip, add the butter, garlic, and thyme, and baste for 1-2 minutes until the thickest part reads 120°F for medium-rare or 125°F for medium. Squeeze the lemon over and serve skin side up.",
+      "ingredients": [4, 5, 6, 7]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: dry brine time (15 minutes vs 1 hour), stainless vs cast iron, starting in a cold pan, skin-off fillets.",
+    "Finish with [cilantro lime sauce](recipes/cilantro_lime_sauce) or the hot honey sauce from [hot honey chicken breast](recipes/hot_honey_chicken_breast)."
+  ],
+  "created_at": "2026-10-22"
+}

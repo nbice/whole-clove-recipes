@@ -1,0 +1,88 @@
+{
+  "title": "tostadas",
+  "description": "crisp-fried tortillas with refried beans, meat, and the works",
+  "category": "mains",
+  "tags": "mexican, tostadas, beans, tortillas",
+  "prep_time": "25 minutes",
+  "cook_time": "20 minutes",
+  "inactive_time": "",
+  "total_time": "45 minutes",
+  "yields": "8 tostadas",
+  "equipment": [
+    "skillet",
+    "thermometer",
+    "wire rack",
+    "potato masher"
+  ],
+  "ingredients": [
+    {
+      "group": "shells",
+      "items": [
+        {"qty": 8, "item": "corn tortillas"},
+        {"qty": 1, "unit": "C", "item": "neutral oil", "prep": "for shallow frying"},
+        {"item": "kosher salt"}
+      ]
+    },
+    {
+      "group": "beans",
+      "items": [
+        {"qty": 2, "unit": "T", "item": "lard", "prep": "or bacon fat or oil"},
+        {"qty": "1/2", "item": "white onion", "prep": "diced"},
+        {"qty": 2, "item": "garlic cloves", "prep": "minced"},
+        {"qty": 2, "item": "cans pinto beans", "prep": "15 oz each, drained with the liquid reserved"},
+        {"qty": 1, "unit": "t", "item": "ground cumin"},
+        {"item": "kosher salt", "prep": "to taste"}
+      ]
+    },
+    {
+      "group": "assembly",
+      "items": [
+        {"qty": 2, "unit": "C", "item": "shredded chicken", "prep": "or leftover carne asada, barbacoa, or birria"},
+        {"qty": 2, "unit": "C", "item": "iceberg lettuce", "prep": "shredded"},
+        {"qty": "1/2", "unit": "C", "item": "cotija cheese", "prep": "crumbled"},
+        {"qty": "1/2", "unit": "C", "item": "mexican crema", "prep": "or sour cream thinned with lime juice"},
+        {"qty": 1, "item": "roma tomato", "prep": "diced"},
+        {"qty": 1, "item": "avocado", "prep": "sliced"},
+        {"item": "lime wedges"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "shells",
+      "directions": [
+        {
+          "step": "Heat 1/2 inch of oil in a skillet to 350°F. Fry the tortillas one at a time, 45-60 seconds per side, until golden and rigid. Press with tongs to keep them flat. Drain on a rack and salt.",
+          "ingredients": [0, 1, 2]
+        }
+      ]
+    },
+    {
+      "group": "beans",
+      "directions": [
+        {
+          "step": "Melt the lard in a skillet over medium heat. Cook the onion 5 minutes until soft, then the garlic 30 seconds.",
+          "ingredients": [0, 1, 2]
+        },
+        {
+          "step": "Add the beans and cumin. Mash with a potato masher, adding the reserved bean liquid a splash at a time until creamy and spreadable. Salt to taste.",
+          "ingredients": [3, 4, 5]
+        }
+      ]
+    },
+    {
+      "group": "assembly",
+      "directions": [
+        {
+          "step": "Spread a thick layer of beans on each shell. Top with meat, lettuce, cheese, crema, tomato, and avocado. Finish with lime.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: fried vs oven-baked shells (400°F for 8 minutes, brushed with oil), pinto vs black beans, crema vs cilantro lime sauce.",
+    "Use the corn tortillas draft for the shells. Top with [barbacoa](recipes/barbacoa) and [cilantro lime sauce](recipes/cilantro_lime_sauce)."
+  ],
+  "created_at": "2026-10-22"
+}

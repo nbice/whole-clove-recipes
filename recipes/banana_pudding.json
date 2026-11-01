@@ -1,0 +1,142 @@
+{
+  "title": "banana pudding",
+  "description": "",
+  "category": "desserts",
+  "tags": "banana, pudding, dessert, southern, custard, comfort",
+  "prep_time": "30 minutes",
+  "cook_time": "1 hour",
+  "inactive_time": "4 hours",
+  "total_time": "5 hours 30 minutes",
+  "yields": "12 servings",
+  "equipment": [
+    "9x9 dish, trifle bowl, or cake pan",
+    "pastry brush",
+    "sheet tray",
+    "fine mesh strainer"
+  ],
+  "ingredients": [
+    {
+      "group": "caramel sauce",
+      "items": [
+        {"qty": 80, "unit": "ml", "item": "heavy cream"},
+        {"qty": 85, "unit": "g", "item": "unsalted butter", "prep": "cut into small cubes"},
+        {"qty": "1/4", "unit": "t", "item": "fine sea salt"},
+        {"qty": 1, "unit": "t", "item": "vanilla extract"},
+        {"qty": 1, "unit": "T", "item": "black rum"},
+        {"qty": 220, "unit": "g", "item": "sugar"},
+        {"qty": 2, "unit": "T", "item": "corn syrup"},
+        {"qty": 60, "unit": "ml", "item": "water"}
+      ]
+    },
+    {
+      "group": "pudding",
+      "items": [
+        {"qty": 1, "item": "banana", "prep": "optional"},
+        {"qty": 1, "unit": "T", "item": "honey", "prep": "optional, for roasting the banana"},
+        {"qty": 475, "unit": "ml", "item": "whole milk"},
+        {"qty": 250, "unit": "ml", "item": "heavy cream"},
+        {"qty": 1, "item": "cinnamon stick", "prep": "optional"},
+        {"qty": 4, "item": "egg yolks", "prep": "room temperature"},
+        {"qty": 170, "unit": "g", "item": "sugar"},
+        {"qty": "4 1/2", "unit": "T", "item": "cornstarch"},
+        {"qty": 1, "unit": "T", "item": "vanilla extract"},
+        {"qty": "1/4", "unit": "t", "item": "salt"},
+        {"qty": 4, "unit": "T", "item": "unsalted butter", "prep": "cold, cut into cubes"}
+      ]
+    },
+    {
+      "group": "whipped cream",
+      "items": [
+        {"qty": 250, "unit": "ml", "item": "heavy cream", "prep": "cold"},
+        {"qty": 3, "unit": "T", "item": "powdered sugar"},
+        {"qty": 1, "unit": "t", "item": "vanilla extract"}
+      ]
+    },
+    {
+      "group": "assembly",
+      "items": [
+        {"qty": 1, "item": "11oz box vanilla wafers"},
+        {"qty": 4, "item": "bananas", "prep": "ripe but firm, sliced into 1/4\" pieces"},
+        {"qty": 1, "item": "caramel sauce", "prep": "optional"},
+        {"qty": 1, "item": "pudding"},
+        {"qty": 1, "item": "whipped cream"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "caramel sauce",
+      "directions": [
+        {
+          "step": "Measure and store the cream in a separate container and place in the fridge. Do the same with the butter. Measure the salt, vanilla extract, and rum into separate containers and keep them on the counter next to your workstation.",
+          "ingredients": [0, 1, 2, 3, 4]
+        },
+        {
+          "step": "Mix together the sugar, corn syrup, and water in a deep saucepot and set over medium heat. Stir frequently until all of the sugar is dissolved and the liquid is clear. Keep a wet pastry brush nearby to brush undissolved sugar down the sides of the pot.",
+          "ingredients": [5, 6, 7]
+        },
+        "Once all of the sugar is dissolved, stop stirring and instead swirl the pot occasionally so the sugar cooks evenly. At this stage, stirring the liquid with a spatula could disrupt the sugar and cause crystallization.",
+        "Continue cooking and swirling the pot until the liquid becomes golden in color. This could take 10-15 minutes. Remove the cream and butter from the fridge at this stage. Continue cooking just until the liquid begins to smoke, or a deep golden color is reached. Immediately remove the pot from the heat.",
+        "Add the butter one cube at a time and whisk until fully incorporated before adding the next. Be careful not to burn your hands, as the caramel will bubble up.",
+        "Stream in the cream until fully incorporated, whisking constantly.",
+        "Add the vanilla, rum, and salt, then whisk until fully incorporated.",
+        "Pour the caramel into a heatproof container, such as a mason jar, and set aside to cool."
+      ]
+    },
+    {
+      "group": "pudding",
+      "directions": [
+        "Preheat the oven to 350°F.",
+        {
+          "step": "Peel back the banana peel while leaving it intact at the base. Rub the honey all over the flesh of the banana and then replace the banana peel. Place the banana in the oven on a foil-lined sheet tray and cook for 15-20 minutes or until the banana is extremely tender.",
+          "ingredients": [0, 1]
+        },
+        "Take the banana out of the oven, then remove and discard the peel. Mash the roasted banana in a bowl with a fork.",
+        {
+          "step": "Add the milk, cream, and mashed banana to a saucepot and whisk together until combined. Break the cinnamon stick into pieces, add it to the pot, then set over medium heat. Stir occasionally with a rubber spatula.",
+          "ingredients": [2, 3, 4]
+        },
+        {
+          "step": "Add the egg yolks and sugar to a heatproof bowl. Whisk together until the mixture resembles a pale yellow paste. Add the cornstarch and whisk again until smooth.",
+          "ingredients": [5, 6, 7]
+        },
+        "Once the mixture on the stove starts steaming, take a ladle of the liquid and stream it into the egg mixture while constantly whisking. Continue streaming in the hot liquid until about half of it is incorporated. Pour the egg mixture back into the pot and continue to cook over medium heat, stirring constantly. Cook for an additional 5-10 minutes until the mixture is extremely thick, coats the spatula, and falls off the spatula in ribbons.",
+        {
+          "step": "Remove from the heat and use the rubber spatula to press the pudding through a fine mesh strainer into a metal bowl. Discard the solids. Add the vanilla and salt to the pudding, then whisk until fully incorporated. Add the butter to the pudding and whisk again until all of the butter is melted.",
+          "ingredients": [8, 9, 10]
+        }
+      ]
+    },
+    {
+      "group": "whipped cream",
+      "directions": [
+        {
+          "step": "Once ready to serve the pudding, start whisking the cold cream in a metal bowl. Continue whisking until soft peaks form.",
+          "ingredients": [0]
+        },
+        {
+          "step": "Add the powdered sugar and vanilla extract and whisk to incorporate. Continue whisking until stiff peaks form.",
+          "ingredients": [1, 2]
+        }
+      ]
+    },
+    {
+      "group": "assembly",
+      "directions": [
+        {
+          "step": "In a 9x9 dish, trifle bowl, or cake pan, layer half of the wafers, half of the banana slices, half of the caramel sauce, and half of the pudding. Repeat to make a second layer. Cover and refrigerate for at least 4 hours.",
+          "ingredients": [0, 1, 2, 3]
+        },
+        {
+          "step": "Remove from the fridge, top with whipped cream, and serve immediately.",
+          "ingredients": [4]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "For a more traditional banana pudding, simply omit the optional ingredients.",
+    "Any type of rum or bourbon works in the caramel sauce, or replace it with 2 t vanilla extract."
+  ],
+  "created_at": "2026-11-01"
+}

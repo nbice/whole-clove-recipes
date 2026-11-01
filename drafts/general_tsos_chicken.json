@@ -1,0 +1,100 @@
+{
+  "title": "general tso's chicken",
+  "description": "crispy chicken in a savory, chili-forward glaze",
+  "category": "mains",
+  "tags": "chicken, chinese, fried, spicy, sweet and sour",
+  "prep_time": "25 minutes",
+  "cook_time": "25 minutes",
+  "inactive_time": "",
+  "total_time": "50 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "dutch oven",
+    "thermometer",
+    "wire rack",
+    "wok or large skillet"
+  ],
+  "ingredients": [
+    {
+      "group": "chicken",
+      "items": [
+        {"qty": 1.5, "unit": "lb", "item": "chicken thighs", "prep": "boneless skinless, cut into 1-inch pieces"},
+        {"qty": 1, "item": "egg white"},
+        {"qty": 1, "unit": "T", "item": "soy sauce"},
+        {"qty": 1, "unit": "T", "item": "shaoxing wine"},
+        {"qty": "1/2", "unit": "C", "item": "cornstarch"},
+        {"qty": "1/4", "unit": "C", "item": "all purpose flour"},
+        {"qty": "1/2", "unit": "t", "item": "baking powder"},
+        {"qty": "1/2", "unit": "t", "item": "salt"},
+        {"qty": 1, "unit": "L", "item": "neutral oil", "prep": "for frying"}
+      ]
+    },
+    {
+      "group": "sauce",
+      "items": [
+        {"qty": "1/4", "unit": "C", "item": "chicken broth"},
+        {"qty": 3, "unit": "T", "item": "soy sauce"},
+        {"qty": 2, "unit": "T", "item": "rice vinegar"},
+        {"qty": 2, "unit": "T", "item": "sugar"},
+        {"qty": 1, "unit": "T", "item": "hoisin sauce"},
+        {"qty": 1, "unit": "T", "item": "shaoxing wine"},
+        {"qty": 1, "unit": "t", "item": "dark soy sauce", "prep": "optional, for color"},
+        {"qty": 2, "unit": "t", "item": "cornstarch"},
+        {"qty": 1, "unit": "t", "item": "sesame oil"}
+      ]
+    },
+    {
+      "group": "stir fry",
+      "items": [
+        {"qty": 1, "unit": "T", "item": "neutral oil"},
+        {"qty": 8, "item": "dried red chilies", "prep": "whole"},
+        {"qty": 3, "item": "garlic cloves", "prep": "minced"},
+        {"qty": 1, "unit": "T", "item": "ginger", "prep": "minced"},
+        {"qty": 2, "item": "scallions", "prep": "sliced"},
+        {"qty": 1, "unit": "t", "item": "sesame seeds"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "chicken",
+      "directions": [
+        {
+          "step": "Whisk the egg white, soy sauce, and wine and toss with the chicken. Marinate 15 minutes. In a second bowl, mix the cornstarch, flour, baking powder, and salt.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6, 7]
+        },
+        {
+          "step": "Heat the oil to 350°F. Dredge the chicken piece by piece, shaking off the excess, and fry in batches 4-5 minutes until golden and crisp. Drain on a wire rack.",
+          "ingredients": [8]
+        }
+      ]
+    },
+    {
+      "group": "sauce",
+      "directions": [
+        {
+          "step": "Whisk everything together until the cornstarch dissolves.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6, 7, 8]
+        }
+      ]
+    },
+    {
+      "group": "stir fry",
+      "directions": [
+        {
+          "step": "Heat the oil in a wok over medium-high. Add the chilies and stir 30 seconds until fragrant. Add the garlic and ginger and stir 30 seconds more.",
+          "ingredients": [0, 1, 2, 3]
+        },
+        "Give the sauce a stir and pour it in. Simmer 1-2 minutes until glossy and thick.",
+        {
+          "step": "Add the fried chicken and toss to coat. Top with scallions and sesame seeds and serve with steamed broccoli and rice.",
+          "ingredients": [4, 5]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. This should land more savory and chili-forward than orange chicken: hoisin and dried chilies, less sugar. Variables to test: egg white batter vs plain cornstarch dredge, double fry, hoisin amount."
+  ],
+  "created_at": "2026-10-22"
+}

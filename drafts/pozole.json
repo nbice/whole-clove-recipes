@@ -1,0 +1,64 @@
+{
+  "title": "pozole",
+  "description": "red pork and hominy soup with a guajillo and ancho broth",
+  "category": "soups",
+  "tags": "pork, mexican, soup, hominy, chilies",
+  "prep_time": "30 minutes",
+  "cook_time": "3 hours",
+  "inactive_time": "",
+  "total_time": "3 hours 30 minutes",
+  "yields": "8 servings",
+  "equipment": [
+    "large stock pot",
+    "blender",
+    "fine mesh strainer",
+    "skillet"
+  ],
+  "ingredients": [
+    {"qty": 3, "unit": "lb", "item": "pork shoulder", "prep": "cut into 2-inch chunks"},
+    {"qty": 1, "unit": "lb", "item": "pork neck bones", "prep": "or a trotter, optional for body"},
+    {"qty": 1, "item": "white onion", "prep": "halved"},
+    {"qty": 1, "item": "head of garlic", "prep": "halved crosswise"},
+    {"qty": 2, "item": "bay leaves"},
+    {"qty": 1, "unit": "T", "item": "kosher salt", "prep": "plus more to taste"},
+    {"qty": 12, "unit": "C", "item": "water"},
+    {"qty": 6, "item": "dried guajillo chilies", "prep": "stemmed and seeded"},
+    {"qty": 2, "item": "dried ancho chilies", "prep": "stemmed and seeded"},
+    {"qty": 2, "item": "dried chiles de árbol", "prep": "optional, for heat"},
+    {"qty": 3, "item": "garlic cloves"},
+    {"qty": 1, "unit": "t", "item": "ground cumin"},
+    {"qty": 1, "unit": "T", "item": "mexican oregano"},
+    {"qty": 2, "item": "cans hominy", "prep": "25 oz each, drained and rinsed"},
+    {"item": "cabbage", "prep": "thinly sliced, for serving"},
+    {"item": "radishes", "prep": "thinly sliced, for serving"},
+    {"item": "white onion", "prep": "diced, for serving"},
+    {"item": "lime wedges", "prep": "for serving"},
+    {"item": "mexican oregano", "prep": "for serving"},
+    {"item": "tostadas or tortilla chips", "prep": "for serving"}
+  ],
+  "amount_variations": ["0.5x"],
+  "directions": [
+    {
+      "step": "Put the pork, bones, onion, garlic head, bay leaves, salt, and water in a large pot. Bring to a boil, skim the foam, then simmer uncovered for 2 hours until the pork is fork tender.",
+      "ingredients": [0, 1, 2, 3, 4, 5, 6]
+    },
+    {
+      "step": "Meanwhile, toast the chilies in a dry skillet 30 seconds per side until fragrant. Cover with 2 C hot water and soak 20 minutes. Blend with the soaking water, garlic cloves, cumin, and oregano until smooth, then strain.",
+      "ingredients": [7, 8, 9, 10, 11, 12]
+    },
+    "Lift out the pork and shred it, discarding bones. Fish out the onion, garlic head, and bay leaves.",
+    {
+      "step": "Stir the chili purée and hominy into the broth and return the pork. Simmer 30-45 minutes so the hominy swells and the broth turns deep red. Salt until it tastes like something.",
+      "ingredients": [13]
+    },
+    {
+      "step": "Serve in wide bowls with cabbage, radish, onion, lime, a pinch of oregano crushed between your fingers, and tostadas on the side.",
+      "ingredients": [14, 15, 16, 17, 18, 19]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: neck bones or trotter for body, chili ratio, canned vs dried hominy (soak overnight and cook 2 hours), simmering the pot on the smoker.",
+    "The shells from the tostadas draft are the right thing on the side. [Chipotle sauce](recipes/chipotle_sauce) for anyone who wants it hotter."
+  ],
+  "created_at": "2026-10-22"
+}

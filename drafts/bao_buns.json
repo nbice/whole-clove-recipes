@@ -1,0 +1,45 @@
+{
+  "title": "bao buns",
+  "description": "soft steamed folded buns for stuffing with pork, bulgogi, or fried chicken",
+  "category": "sides",
+  "tags": "bao, buns, steamed, chinese, bread",
+  "prep_time": "30 minutes",
+  "cook_time": "20 minutes",
+  "inactive_time": "1 hour 45 minutes",
+  "total_time": "2 hours 35 minutes",
+  "yields": "12 buns",
+  "equipment": [
+    "bamboo steamer",
+    "wok or pot",
+    "rolling pin",
+    "parchment",
+    "kitchen scale"
+  ],
+  "ingredients": [
+    {"qty": 300, "unit": "g", "item": "all purpose flour"},
+    {"qty": 30, "unit": "g", "item": "sugar"},
+    {"qty": 4, "unit": "g", "item": "instant yeast"},
+    {"qty": 1, "unit": "t", "item": "baking powder"},
+    {"qty": "1/4", "unit": "t", "item": "salt"},
+    {"qty": 100, "unit": "g", "item": "whole milk", "prep": "warm"},
+    {"qty": 70, "unit": "g", "item": "water", "prep": "warm"},
+    {"qty": 1, "unit": "T", "item": "neutral oil", "prep": "plus more for brushing"}
+  ],
+  "amount_variations": ["2x"],
+  "directions": [
+    {
+      "step": "Whisk the flour, sugar, yeast, baking powder, and salt. Add the milk, water, and oil and mix into a shaggy dough. Knead 8-10 minutes by hand or 5 minutes in a stand mixer until smooth and soft. Cover and rise 1 hour, until doubled.",
+      "ingredients": [0, 1, 2, 3, 4, 5, 6, 7]
+    },
+    "Punch down and divide into 12 pieces (about 42 g each). Roll each into a 3x5-inch oval. Brush the top lightly with oil, lay a chopstick across the middle, fold in half over it, and slide the chopstick out.",
+    "Set each bun on a square of parchment, cover, and proof 30-45 minutes until puffy.",
+    "Bring water to a boil in a wok or pot. Steam in batches in a bamboo steamer over medium-high heat for 10 minutes. Don't lift the lid early. Turn off the heat and wait 2 minutes before opening so the buns don't collapse.",
+    "Serve warm, filled."
+  ],
+  "notes": [
+    "DRAFT. Variables to test: all purpose vs a 50/50 blend with cake flour for a whiter, softer bun, milk vs all water, 1 T lard in the dough, steam time.",
+    "Fill with [smoked pork butt](recipes/smoked_pork_butt) and [honey chipotle bbq sauce](recipes/honey_chipotle_bbq_sauce), or bulgogi with quick pickled cucumber.",
+    "Freeze steamed buns and re-steam 5 minutes from frozen."
+  ],
+  "created_at": "2026-10-22"
+}

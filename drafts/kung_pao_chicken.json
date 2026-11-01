@@ -1,0 +1,96 @@
+{
+  "title": "kung pao chicken",
+  "description": "dried chilies, sichuan peppercorns, black vinegar, peanuts",
+  "category": "mains",
+  "tags": "chicken, chinese, stir fry, sichuan, spicy, peanuts",
+  "prep_time": "25 minutes",
+  "cook_time": "10 minutes",
+  "inactive_time": "",
+  "total_time": "35 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "wok or large skillet"
+  ],
+  "ingredients": [
+    {
+      "group": "chicken",
+      "items": [
+        {"qty": 1.5, "unit": "lb", "item": "chicken thighs", "prep": "boneless skinless, cut into 3/4-inch pieces"},
+        {"qty": 1, "unit": "T", "item": "soy sauce"},
+        {"qty": 1, "unit": "T", "item": "shaoxing wine"},
+        {"qty": 1, "unit": "t", "item": "cornstarch"},
+        {"qty": "1/4", "unit": "t", "item": "salt"}
+      ]
+    },
+    {
+      "group": "sauce",
+      "items": [
+        {"qty": 2, "unit": "T", "item": "soy sauce"},
+        {"qty": 1, "unit": "T", "item": "chinkiang black vinegar"},
+        {"qty": 1, "unit": "T", "item": "shaoxing wine"},
+        {"qty": 1, "unit": "T", "item": "sugar"},
+        {"qty": 2, "unit": "T", "item": "chicken broth", "prep": "or water"},
+        {"qty": 1, "unit": "t", "item": "cornstarch"},
+        {"qty": 1, "unit": "t", "item": "sesame oil"},
+        {"qty": 1, "unit": "t", "item": "dark soy sauce", "prep": "optional, for color"}
+      ]
+    },
+    {
+      "group": "stir fry",
+      "items": [
+        {"qty": 3, "unit": "T", "item": "neutral oil"},
+        {"qty": 10, "item": "dried red chilies", "prep": "snipped in half, seeds shaken out"},
+        {"qty": 1, "unit": "t", "item": "sichuan peppercorns"},
+        {"qty": 4, "item": "garlic cloves", "prep": "sliced"},
+        {"qty": 1, "unit": "inch", "item": "ginger", "prep": "peeled and sliced"},
+        {"qty": 6, "item": "scallions", "prep": "cut into 1-inch pieces, whites and greens separated"},
+        {"qty": "1/2", "unit": "C", "item": "roasted peanuts"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "chicken",
+      "directions": [
+        {
+          "step": "Toss the chicken with the soy sauce, wine, cornstarch, and salt. Marinate 20 minutes.",
+          "ingredients": [0, 1, 2, 3, 4]
+        }
+      ]
+    },
+    {
+      "group": "sauce",
+      "directions": [
+        {
+          "step": "Whisk everything together until the cornstarch dissolves.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6, 7]
+        }
+      ]
+    },
+    {
+      "group": "stir fry",
+      "directions": [
+        {
+          "step": "Heat a wok over high heat until smoking. Add 2 T oil and the chicken in a single layer. Sear undisturbed for 1-2 minutes, then stir fry 2-3 minutes until just cooked through. Remove to a plate.",
+          "ingredients": [{"index": 0, "qty": 2, "unit": "T"}]
+        },
+        {
+          "step": "Lower the heat to medium. Add the remaining 1 T oil, the chilies, and the peppercorns. Stir 30 seconds until fragrant and the chilies darken slightly, but don't let them burn.",
+          "ingredients": [{"index": 0, "qty": 1, "unit": "T"}, 1, 2]
+        },
+        {
+          "step": "Add the garlic, ginger, and scallion whites. Stir fry 30 seconds.",
+          "ingredients": [3, 4, 5]
+        },
+        {
+          "step": "Return the chicken, give the sauce a stir, and pour it in. Toss over high heat for 1 minute until glossy and thickened. Add the peanuts and scallion greens, toss once, and serve over rice.",
+          "ingredients": [6]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: thighs vs velveted breast, chili count for heat, toasting the peanuts in the oil first, vinegar amount, adding diced bell pepper or celery."
+  ],
+  "created_at": "2026-10-22"
+}

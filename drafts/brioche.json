@@ -1,0 +1,51 @@
+{
+  "title": "brioche",
+  "description": "rich pull-apart loaf with an overnight cold rise",
+  "category": "sides",
+  "tags": "brioche, bread, baking, butter, enriched dough",
+  "prep_time": "40 minutes",
+  "cook_time": "40 minutes",
+  "inactive_time": "12 hours",
+  "total_time": "13 hours 20 minutes",
+  "yields": "1 loaf",
+  "equipment": [
+    "stand mixer with dough hook",
+    "9x5 loaf pan",
+    "kitchen scale",
+    "thermometer"
+  ],
+  "ingredients": [
+    {"qty": 400, "unit": "g", "item": "bread flour"},
+    {"qty": 50, "unit": "g", "item": "sugar"},
+    {"qty": 8, "unit": "g", "item": "salt"},
+    {"qty": 7, "unit": "g", "item": "instant yeast"},
+    {"qty": 4, "item": "eggs", "prep": "cold"},
+    {"qty": 60, "unit": "g", "item": "whole milk", "prep": "cold"},
+    {"qty": 200, "unit": "g", "item": "unsalted butter", "prep": "softened, cut into cubes"},
+    {"qty": 1, "item": "egg", "prep": "for egg wash"},
+    {"qty": 1, "unit": "T", "item": "milk", "prep": "for egg wash"}
+  ],
+  "amount_variations": ["2x"],
+  "directions": [
+    {
+      "step": "In the stand mixer bowl, combine the flour, sugar, salt, and yeast. Add the eggs and milk. Mix on low until a shaggy dough forms, then on medium for 8-10 minutes until smooth and pulling away from the sides.",
+      "ingredients": [0, 1, 2, 3, 4, 5]
+    },
+    {
+      "step": "With the mixer on low, add the butter a few cubes at a time, waiting for each addition to disappear before adding more. Once it's all in, mix on medium 8-10 minutes until the dough is glossy, elastic, and passes the windowpane test. It will be soft and sticky.",
+      "ingredients": [6]
+    },
+    "Cover and rise at room temperature for 1 hour. Fold the dough over itself a few times, cover, and refrigerate 8-24 hours.",
+    "Working with cold dough, divide into 8 equal pieces (about 110 g each) and roll into tight balls. Arrange in two rows of four in a buttered 9x5 loaf pan. Cover and proof 2-3 hours at room temperature, until doubled and domed just above the rim.",
+    {
+      "step": "Preheat the oven to 350°F. Whisk the egg and milk and brush over the loaf. Bake 35-40 minutes, until deep golden and 190°F internal. Tent with foil if it's browning too fast after 25 minutes.",
+      "ingredients": [7, 8]
+    },
+    "Cool in the pan 10 minutes, then on a rack completely before slicing."
+  ],
+  "notes": [
+    "DRAFT. Variables to test: butter at 50% vs 60% of flour weight, overnight cold retard vs same-day bake, 8 balls vs 3 large sections, bake temperature.",
+    "Day-old slices are the base for french toast."
+  ],
+  "created_at": "2026-10-22"
+}

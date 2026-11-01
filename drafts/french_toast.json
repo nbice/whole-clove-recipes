@@ -1,0 +1,52 @@
+{
+  "title": "french toast",
+  "description": "thick-cut brioche, custard soaked, griddled in butter",
+  "category": "mains",
+  "tags": "french toast, breakfast, brioche, eggs",
+  "prep_time": "10 minutes",
+  "cook_time": "20 minutes",
+  "inactive_time": "",
+  "total_time": "30 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "cast iron skillet or griddle",
+    "shallow dish",
+    "wire rack"
+  ],
+  "ingredients": [
+    {"qty": 8, "item": "brioche slices", "prep": "3/4-inch thick, day old"},
+    {"qty": 4, "item": "eggs"},
+    {"qty": 1, "unit": "C", "item": "whole milk"},
+    {"qty": "1/4", "unit": "C", "item": "heavy cream"},
+    {"qty": 2, "unit": "T", "item": "sugar"},
+    {"qty": 1, "unit": "t", "item": "vanilla extract"},
+    {"qty": "1/2", "unit": "t", "item": "cinnamon"},
+    {"qty": "1/4", "unit": "t", "item": "salt"},
+    {"qty": 3, "unit": "T", "item": "butter", "prep": "for the pan"},
+    {"item": "maple syrup", "prep": "for serving"}
+  ],
+  "amount_variations": ["0.5x", "2x"],
+  "directions": [
+    {
+      "step": "Whisk the eggs, milk, cream, sugar, vanilla, cinnamon, and salt until no streaks of egg remain.",
+      "ingredients": [1, 2, 3, 4, 5, 6, 7]
+    },
+    {
+      "step": "Soak each slice 20-30 seconds per side. The center should be wet through but the slice should still hold its shape.",
+      "ingredients": [0]
+    },
+    {
+      "step": "Melt 1 T butter in a skillet over medium heat. Cook 2-3 slices at a time for 3-4 minutes per side, until golden and the center springs back. Wipe the pan and add fresh butter for each batch.",
+      "ingredients": [{"index": 8, "qty": 1, "unit": "T"}]
+    },
+    {
+      "step": "Hold finished slices on a wire rack in a 200°F oven. Serve with maple syrup.",
+      "ingredients": [9]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: soak time vs slice thickness, milk to cream ratio, finishing thick slices in a 400°F oven for 5 minutes, browning the butter in the pan first.",
+    "Top with [strawberry habanero jam](recipes/strawberry_habanero_jam) instead of syrup."
+  ],
+  "created_at": "2026-10-22"
+}

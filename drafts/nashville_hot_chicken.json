@@ -1,0 +1,84 @@
+{
+  "title": "nashville hot chicken",
+  "description": "fried chicken painted with cayenne oil, on white bread with pickles",
+  "category": "mains",
+  "tags": "chicken, fried, spicy, nashville, cayenne, southern",
+  "prep_time": "10 minutes",
+  "cook_time": "5 minutes",
+  "inactive_time": "",
+  "total_time": "15 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "wire rack",
+    "heatproof bowl",
+    "ladle",
+    "pastry brush"
+  ],
+  "ingredients": [
+    {
+      "group": "chicken",
+      "items": [
+        {"qty": 1, "unit": "batch", "item": "fried chicken", "prep": "hot from the fryer"}
+      ]
+    },
+    {
+      "group": "hot oil",
+      "items": [
+        {"qty": "1/2", "unit": "C", "item": "frying oil", "prep": "hot, ladled from the fryer"},
+        {"qty": 3, "unit": "T", "item": "cayenne"},
+        {"qty": 1, "unit": "T", "item": "brown sugar"},
+        {"qty": 1, "unit": "t", "item": "smoked paprika"},
+        {"qty": 1, "unit": "t", "item": "garlic powder"},
+        {"qty": 1, "unit": "t", "item": "chili powder"},
+        {"qty": "1/2", "unit": "t", "item": "kosher salt"},
+        {"qty": "1/2", "unit": "t", "item": "black pepper"}
+      ]
+    },
+    {
+      "group": "serving",
+      "items": [
+        {"qty": 8, "item": "white bread slices"},
+        {"item": "dill pickle chips"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "chicken",
+      "directions": [
+        {
+          "step": "Fry a batch of chicken per the fried chicken recipe and hold it on a wire rack.",
+          "ingredients": [0]
+        }
+      ]
+    },
+    {
+      "group": "hot oil",
+      "directions": [
+        {
+          "step": "Whisk the cayenne, brown sugar, paprika, garlic powder, chili powder, salt, and pepper in a heatproof bowl.",
+          "ingredients": [1, 2, 3, 4, 5, 6, 7]
+        },
+        {
+          "step": "Ladle 1/2 C of the hot frying oil over the spices and whisk until smooth. It will sizzle. Keep warm.",
+          "ingredients": [0]
+        }
+      ]
+    },
+    {
+      "group": "serving",
+      "directions": [
+        "Brush or spoon the hot oil over every surface of the chicken while both are still hot. Go heavier than feels reasonable.",
+        {
+          "step": "Serve on white bread with pickles on top.",
+          "ingredients": [0, 1]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Times don't include frying the chicken. Variables to test: cayenne amount (2 vs 4 T), brown sugar for balance, lard vs frying oil for the paste, pickle juice brine instead of buttermilk. Link to the fried chicken recipe once it's published.",
+    "The sweet-heat cousin of [hot honey chicken breast](recipes/hot_honey_chicken_breast)."
+  ],
+  "created_at": "2026-10-22"
+}

@@ -1,0 +1,60 @@
+{
+  "title": "fish and potato pie",
+  "description": "",
+  "category": "mains",
+  "tags": "fish, cod, potatoes, pie, sourdough discard",
+  "prep_time": "",
+  "cook_time": "",
+  "inactive_time": "",
+  "total_time": "",
+  "yields": "",
+  "equipment": [],
+  "ingredients": [
+    {
+      "group": "crust",
+      "items": [
+        {
+          "qty": 120,
+          "unit": "g",
+          "item": "all purpose flour"
+        },
+        {
+          "qty": 40,
+          "unit": "g",
+          "item": "whole wheat flour"
+        },
+        {
+          "qty": 113,
+          "unit": "g",
+          "item": "unsalted butter"
+        },
+        {
+          "qty": 100,
+          "unit": "g",
+          "item": "sourdough discard"
+        },
+        {
+          "item": "ice water"
+        }
+      ]
+    },
+    {
+      "group": "filling",
+      "items": [
+        {
+          "item": "cod"
+        },
+        {
+          "item": "red potatoes"
+        }
+      ]
+    }
+  ],
+  "amount_variations": [
+    "0.5x",
+    "2x"
+  ],
+  "directions": [],
+  "notes": [],
+  "created_at": "2026-10-01"
+}

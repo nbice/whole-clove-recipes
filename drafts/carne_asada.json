@@ -1,0 +1,56 @@
+{
+  "title": "carne asada",
+  "description": "citrus and chipotle marinated skirt steak, charred hard and chopped for tacos",
+  "category": "mains",
+  "tags": "beef, mexican, steak, tacos, grilled",
+  "prep_time": "20 minutes",
+  "cook_time": "10 minutes",
+  "inactive_time": "2 hours",
+  "total_time": "2 hours 40 minutes",
+  "yields": "6 servings",
+  "equipment": [
+    "grill or cast iron skillet",
+    "thermometer"
+  ],
+  "ingredients": [
+    {"qty": 2, "unit": "lb", "item": "skirt steak", "prep": "or flap or flank"},
+    {"qty": "1/2", "unit": "C", "item": "orange juice"},
+    {"qty": "1/4", "unit": "C", "item": "lime juice", "prep": "about 3 limes"},
+    {"qty": "1/4", "unit": "C", "item": "soy sauce"},
+    {"qty": "1/4", "unit": "C", "item": "olive oil"},
+    {"qty": "1/2", "unit": "C", "item": "cilantro", "prep": "chopped"},
+    {"qty": 4, "item": "garlic cloves", "prep": "minced"},
+    {"qty": 1, "item": "jalapeño", "prep": "minced"},
+    {"qty": 1, "unit": "T", "item": "chipotle in adobo", "prep": "minced"},
+    {"qty": 2, "unit": "t", "item": "ground cumin"},
+    {"qty": 1, "unit": "t", "item": "ground coriander"},
+    {"qty": 1, "unit": "t", "item": "mexican oregano"},
+    {"qty": 1, "unit": "t", "item": "black pepper"},
+    {"qty": 2, "unit": "t", "item": "kosher salt"},
+    {"item": "white onion", "prep": "diced, for serving"},
+    {"item": "cilantro", "prep": "chopped, for serving"},
+    {"item": "lime wedges", "prep": "for serving"}
+  ],
+  "amount_variations": ["0.5x", "2x"],
+  "directions": [
+    {
+      "step": "Whisk the orange juice, lime juice, soy sauce, olive oil, cilantro, garlic, jalapeño, chipotle, cumin, coriander, oregano, pepper, and salt. Set aside 1/4 C for serving.",
+      "ingredients": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+    },
+    {
+      "step": "Marinate the steak in the rest for 2-8 hours. Don't go longer; the citrus turns the meat mushy.",
+      "ingredients": [0]
+    },
+    "Remove the steak, pat dry, and let it sit at room temperature for 30 minutes. Get the grill as hot as it goes, or heat a cast iron skillet until smoking.",
+    "Grill 3-4 minutes per side for medium-rare (130°F). Skirt steak is thin and cooks fast, so chase a hard char over everything else.",
+    {
+      "step": "Rest 10 minutes. Slice thin against the grain, then chop into bite-size pieces. Toss with the reserved marinade. Serve on corn tortillas with onion, cilantro, and lime.",
+      "ingredients": [14, 15, 16]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: skirt vs flap vs flank, marinade time (2 vs 6 hours), soy sauce vs plain salt, grill vs cast iron.",
+    "Serve with [cilantro lime sauce](recipes/cilantro_lime_sauce) and [chipotle sauce](recipes/chipotle_sauce)."
+  ],
+  "created_at": "2026-10-22"
+}

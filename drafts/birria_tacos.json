@@ -1,0 +1,94 @@
+{
+  "title": "birria tacos",
+  "description": "chili-braised beef, cheese-stuffed tortillas fried in the fat, consomé for dipping",
+  "category": "mains",
+  "tags": "beef, mexican, tacos, braise, consomé, spicy",
+  "prep_time": "45 minutes",
+  "cook_time": "4 hours",
+  "inactive_time": "",
+  "total_time": "4 hours 45 minutes",
+  "yields": "8 servings",
+  "equipment": [
+    "dutch oven",
+    "blender",
+    "fine mesh strainer",
+    "large skillet or comal"
+  ],
+  "ingredients": [
+    {
+      "group": "birria",
+      "items": [
+        {"qty": 3, "unit": "lb", "item": "beef chuck roast", "prep": "cut into 3-inch chunks"},
+        {"qty": 1, "unit": "lb", "item": "beef short ribs", "prep": "bone-in, optional for a richer consomé"},
+        {"qty": 1, "unit": "T", "item": "kosher salt"},
+        {"qty": 5, "item": "dried guajillo chilies", "prep": "stemmed and seeded"},
+        {"qty": 3, "item": "dried ancho chilies", "prep": "stemmed and seeded"},
+        {"qty": 2, "item": "dried chiles de árbol", "prep": "stemmed, optional for heat"},
+        {"qty": 1, "item": "white onion", "prep": "quartered"},
+        {"qty": 6, "item": "garlic cloves"},
+        {"qty": 3, "item": "roma tomatoes"},
+        {"qty": 2, "unit": "T", "item": "apple cider vinegar"},
+        {"qty": 1, "unit": "t", "item": "ground cumin"},
+        {"qty": 1, "unit": "t", "item": "mexican oregano"},
+        {"qty": 1, "item": "cinnamon stick"},
+        {"qty": 2, "item": "bay leaves"},
+        {"qty": 3, "item": "whole cloves"},
+        {"qty": 1, "unit": "t", "item": "black peppercorns"},
+        {"qty": 4, "unit": "C", "item": "beef broth"}
+      ]
+    },
+    {
+      "group": "tacos",
+      "items": [
+        {"qty": 16, "item": "corn tortillas"},
+        {"qty": 2, "unit": "C", "item": "oaxaca cheese", "prep": "shredded, or mozzarella"},
+        {"item": "white onion", "prep": "diced"},
+        {"item": "cilantro", "prep": "chopped"},
+        {"item": "lime wedges"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "birria",
+      "directions": [
+        {
+          "step": "Season the beef all over with salt. Sear in a dry dutch oven over high heat in batches until deeply browned. Set aside.",
+          "ingredients": [0, 1, 2]
+        },
+        {
+          "step": "Toast the dried chilies in the same pot for 30 seconds per side until fragrant. Cover with 2 C hot water and soak 15 minutes.",
+          "ingredients": [3, 4, 5]
+        },
+        {
+          "step": "Blend the soaked chilies and their water with the onion, garlic, tomatoes, vinegar, cumin, and oregano until completely smooth. Strain through a fine mesh sieve into the pot.",
+          "ingredients": [6, 7, 8, 9, 10, 11]
+        },
+        {
+          "step": "Return the beef to the pot. Add the cinnamon, bay leaves, cloves, peppercorns, and broth. Bring to a simmer, cover, and cook in a 325°F oven for 3-3.5 hours, until the beef shreds with a fork.",
+          "ingredients": [12, 13, 14, 15, 16]
+        },
+        "Lift out the beef and shred it, discarding bones. Skim the fat from the consomé into a bowl and reserve it for frying. Taste the consomé and salt it aggressively."
+      ]
+    },
+    {
+      "group": "tacos",
+      "directions": [
+        {
+          "step": "Heat a skillet over medium. Dip a tortilla in the reserved fat, lay it down, and top one half with cheese and shredded beef.",
+          "ingredients": [0, 1]
+        },
+        "Fold over and fry 2-3 minutes per side until crisp and the cheese is melted. Work in batches.",
+        {
+          "step": "Serve with onion, cilantro, and lime, and a cup of hot consomé for dipping.",
+          "ingredients": [2, 3, 4]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: chuck only vs chuck plus short rib, chili blend ratio, oven vs stovetop vs smoker, how much fat to fry the tortillas in.",
+    "Use the corn tortillas draft for the shells. Pairs with [chipotle sauce](recipes/chipotle_sauce)."
+  ],
+  "created_at": "2026-10-22"
+}

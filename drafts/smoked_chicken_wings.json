@@ -1,0 +1,47 @@
+{
+  "title": "smoked chicken wings",
+  "description": "dry brined overnight, smoked low, then blasted hot for crisp skin",
+  "category": "mains",
+  "tags": "chicken, wings, barbecue, smoked, spicy",
+  "prep_time": "15 minutes",
+  "cook_time": "1 hour 15 minutes",
+  "inactive_time": "8 hours",
+  "total_time": "9 hours 30 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "smoker",
+    "wire rack",
+    "sheet pan",
+    "thermometer"
+  ],
+  "ingredients": [
+    {"qty": 3, "unit": "lb", "item": "chicken wings", "prep": "split into flats and drums"},
+    {"qty": 1, "unit": "T", "item": "baking powder", "prep": "aluminum free"},
+    {"qty": 2, "unit": "t", "item": "kosher salt"},
+    {"qty": 1, "unit": "t", "item": "black pepper"},
+    {"qty": 1, "unit": "t", "item": "garlic powder"},
+    {"qty": 1, "unit": "t", "item": "smoked paprika"},
+    {"qty": "1/2", "unit": "t", "item": "chipotle powder"},
+    {"qty": 2, "unit": "T", "item": "butter", "prep": "melted, optional for tossing"},
+    {"item": "sauce", "prep": "honey chipotle bbq, hot honey, or buffalo"}
+  ],
+  "amount_variations": ["2x"],
+  "directions": [
+    {
+      "step": "Pat the wings very dry. Toss with the baking powder, salt, pepper, garlic powder, paprika, and chipotle powder until evenly coated.",
+      "ingredients": [0, 1, 2, 3, 4, 5, 6]
+    },
+    "Arrange on a wire rack over a sheet pan and refrigerate uncovered 8-24 hours. The salt seasons the meat and the baking powder dries the skin so it crisps.",
+    "Run the smoker at 250°F with a mild wood like cherry or apple. Smoke the wings on the rack for 45-60 minutes, until they reach 150°F.",
+    "Crank the smoker to 400°F, or move the rack to a hot grill or a 450°F oven. Cook 10-15 minutes, flipping once, until the skin is crisp and blistered and the wings reach 175-185°F. Wings want to be overcooked; the collagen needs the heat.",
+    {
+      "step": "Toss with melted butter and sauce while hot, or serve dry with sauce on the side.",
+      "ingredients": [7, 8]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: baking powder amount (1 vs 2 T per 3 lb), overnight dry brine vs 2 hours, low-then-hot vs a steady 325°F, grill vs broiler finish, wood choice.",
+    "Sauces: [honey chipotle bbq sauce](recipes/honey_chipotle_bbq_sauce), the hot honey from [hot honey chicken breast](recipes/hot_honey_chicken_breast), or [cilantro lime sauce](recipes/cilantro_lime_sauce) for dipping."
+  ],
+  "created_at": "2026-10-22"
+}

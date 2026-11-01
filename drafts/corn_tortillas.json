@@ -1,0 +1,39 @@
+{
+  "title": "corn tortillas",
+  "description": "masa harina tortillas that puff on the comal",
+  "category": "sides",
+  "tags": "tortillas, corn, masa, mexican",
+  "prep_time": "40 minutes",
+  "cook_time": "20 minutes",
+  "inactive_time": "30 minutes",
+  "total_time": "1 hour 30 minutes",
+  "yields": "16 tortillas",
+  "equipment": [
+    "tortilla press",
+    "comal or cast iron skillet",
+    "kitchen scale",
+    "kitchen towel"
+  ],
+  "ingredients": [
+    {"qty": 250, "unit": "g", "item": "masa harina"},
+    {"qty": "1/2", "unit": "t", "item": "salt"},
+    {"qty": 300, "unit": "g", "item": "warm water", "prep": "plus more as needed"},
+    {"qty": 1, "unit": "T", "item": "lard", "prep": "or neutral oil, optional"}
+  ],
+  "amount_variations": ["2x"],
+  "directions": [
+    {
+      "step": "Mix the masa harina and salt. Add the water and lard and knead with your hands 2-3 minutes until a smooth dough forms. It should feel like play dough: moist, not sticky, and a ball should press flat without cracking at the edges. Add water 1 T at a time if it cracks. Cover and rest 20-30 minutes.",
+      "ingredients": [0, 1, 2, 3]
+    },
+    "Divide into 16 balls (about 35 g each). Keep covered with a damp towel.",
+    "Heat a comal or cast iron skillet over medium-high. Press a ball between two sheets of plastic in the tortilla press to about 5 inches across. Peel off and lay on the hot pan.",
+    "Cook 30 seconds, until the edges start to dry. Flip and cook 45-60 seconds, until speckled. Flip again and cook 15-30 seconds; it should puff. Press gently with a towel to encourage it.",
+    "Stack in a towel-lined basket as you go. The steam finishes them and keeps them soft. Rest 10 minutes before serving."
+  ],
+  "notes": [
+    "DRAFT. Variables to test: hydration (300 vs 320 g water), rest time, masa brand (Masienda vs Maseca), press thickness, flip timing for a reliable puff.",
+    "Made for [barbacoa](recipes/barbacoa) and carne asada."
+  ],
+  "created_at": "2026-10-22"
+}

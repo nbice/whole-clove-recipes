@@ -1,0 +1,85 @@
+{
+  "title": "lo mein",
+  "description": "egg noodles tossed in a wok with vegetables and a soy and oyster sauce",
+  "category": "mains",
+  "tags": "noodles, chinese, stir fry, vegetables",
+  "prep_time": "20 minutes",
+  "cook_time": "10 minutes",
+  "inactive_time": "",
+  "total_time": "30 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "wok or large skillet",
+    "stock pot"
+  ],
+  "ingredients": [
+    {
+      "group": "sauce",
+      "items": [
+        {"qty": 3, "unit": "T", "item": "soy sauce"},
+        {"qty": 2, "unit": "T", "item": "oyster sauce"},
+        {"qty": 1, "unit": "T", "item": "dark soy sauce"},
+        {"qty": 1, "unit": "T", "item": "sesame oil"},
+        {"qty": 1, "unit": "t", "item": "sugar"},
+        {"qty": "1/4", "unit": "t", "item": "white pepper"},
+        {"qty": 1, "unit": "T", "item": "shaoxing wine"}
+      ]
+    },
+    {
+      "group": "noodles",
+      "items": [
+        {"qty": 1, "unit": "lb", "item": "fresh lo mein noodles", "prep": "or 12 oz dried egg noodles"},
+        {"qty": 2, "unit": "T", "item": "neutral oil"},
+        {"qty": 3, "item": "garlic cloves", "prep": "minced"},
+        {"qty": 1, "unit": "T", "item": "ginger", "prep": "minced"},
+        {"qty": 1, "item": "carrot", "prep": "julienned"},
+        {"qty": 2, "unit": "C", "item": "napa cabbage", "prep": "shredded"},
+        {"qty": 4, "unit": "oz", "item": "shiitake mushrooms", "prep": "sliced"},
+        {"qty": 1, "unit": "C", "item": "snow peas"},
+        {"qty": 4, "item": "scallions", "prep": "cut into 2-inch pieces"},
+        {"qty": 1, "unit": "C", "item": "bean sprouts", "prep": "optional"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "sauce",
+      "directions": [
+        {
+          "step": "Whisk everything together.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6]
+        }
+      ]
+    },
+    {
+      "group": "noodles",
+      "directions": [
+        {
+          "step": "Cook the noodles 1 minute shy of the package time. Drain, rinse with cold water, and toss with a little sesame oil so they don't clump.",
+          "ingredients": [0]
+        },
+        {
+          "step": "Heat a wok over high heat until smoking. Add the oil, garlic, and ginger and stir 15 seconds.",
+          "ingredients": [1, 2, 3]
+        },
+        {
+          "step": "Add the carrot, cabbage, and mushrooms. Stir fry 2-3 minutes until the cabbage wilts.",
+          "ingredients": [4, 5, 6]
+        },
+        {
+          "step": "Add the noodles, snow peas, and scallions. Pour the sauce around the edge of the wok and toss 2 minutes until every strand is coated and the noodles pick up a little char.",
+          "ingredients": [7, 8]
+        },
+        {
+          "step": "Toss in the bean sprouts and serve.",
+          "ingredients": [9]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: fresh vs dried noodles, oyster sauce amount, adding a protein (leftover bulgogi, shrimp, or the kung pao chicken), dark soy for color.",
+    "Same wok method as [pork fried rice](recipes/pork_fried_rice)."
+  ],
+  "created_at": "2026-10-22"
+}

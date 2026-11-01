@@ -1,0 +1,50 @@
+{
+  "title": "smoked pork belly",
+  "description": "whole slab, scored and rubbed, smoked to slice thick",
+  "category": "mains",
+  "tags": "pork, barbecue, smoked, pork belly",
+  "prep_time": "20 minutes",
+  "cook_time": "4 hours 30 minutes",
+  "inactive_time": "4 hours",
+  "total_time": "9 hours 10 minutes",
+  "yields": "8 servings",
+  "equipment": [
+    "smoker",
+    "thermometer",
+    "spray bottle",
+    "sharp knife"
+  ],
+  "ingredients": [
+    {"qty": 4, "unit": "lb", "item": "pork belly", "prep": "skinless, one slab about 1.5 inches thick"},
+    {"qty": 1, "unit": "T", "item": "kosher salt"},
+    {"qty": 2, "unit": "T", "item": "brown sugar"},
+    {"qty": 1, "unit": "T", "item": "black pepper"},
+    {"qty": 1, "unit": "T", "item": "smoked paprika"},
+    {"qty": 1, "unit": "t", "item": "garlic powder"},
+    {"qty": 1, "unit": "t", "item": "onion powder"},
+    {"qty": 1, "unit": "t", "item": "chipotle powder"},
+    {"qty": 2, "unit": "T", "item": "yellow mustard", "prep": "binder"},
+    {"qty": "1/2", "unit": "C", "item": "honey chipotle bbq sauce", "prep": "optional glaze"}
+  ],
+  "directions": [
+    {
+      "step": "Trim the fat cap to 1/4 inch and score it in a 1-inch crosshatch, cutting just through the fat. Pat dry.",
+      "ingredients": [0]
+    },
+    {
+      "step": "Mix the salt, brown sugar, pepper, paprika, garlic powder, onion powder, and chipotle. Slather the belly in mustard and coat every side with the rub. Refrigerate uncovered 4-24 hours.",
+      "ingredients": [1, 2, 3, 4, 5, 6, 7, 8]
+    },
+    "Run the smoker at 250°F with a fruit wood or a fruit and hickory blend. Smoke fat side up for 3-4 hours, until the bark is set and the internal temperature reads 165°F. Spritz with apple juice or water every hour after the first.",
+    {
+      "step": "Brush with bbq sauce and keep smoking 30-45 minutes, until the glaze is tacky and the belly reads 175-180°F. For a crisp top, finish 10 minutes at 400°F instead of glazing.",
+      "ingredients": [9]
+    },
+    "Rest 20 minutes. Slice 1/2 inch thick across the grain. For pull-apart belly, take it to 200°F and chop."
+  ],
+  "notes": [
+    "DRAFT. Variables to test: 165°F sliceable vs 200°F pull-apart, scored vs unscored fat cap, glazed vs dry bark, wrapping in butcher paper at 165°F, skin-on with a crackling finish.",
+    "Glaze with [honey chipotle bbq sauce](recipes/honey_chipotle_bbq_sauce). Leftover slices go in bao buns, fried rice, or on a sandwich with [pepper jam](recipes/pepper_jam)."
+  ],
+  "created_at": "2026-10-22"
+}

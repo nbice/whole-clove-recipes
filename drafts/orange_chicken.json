@@ -1,0 +1,87 @@
+{
+  "title": "orange chicken",
+  "description": "crispy fried thighs in a fresh orange glaze",
+  "category": "mains",
+  "tags": "chicken, chinese, orange, fried, sweet",
+  "prep_time": "25 minutes",
+  "cook_time": "25 minutes",
+  "inactive_time": "",
+  "total_time": "50 minutes",
+  "yields": "4 servings",
+  "equipment": [
+    "dutch oven",
+    "thermometer",
+    "wire rack",
+    "saucepan"
+  ],
+  "ingredients": [
+    {
+      "group": "chicken",
+      "items": [
+        {"qty": 1.5, "unit": "lb", "item": "chicken thighs", "prep": "boneless skinless, cut into 1-inch pieces"},
+        {"qty": 1, "item": "egg"},
+        {"qty": 2, "unit": "T", "item": "soy sauce"},
+        {"qty": "1/2", "unit": "C", "item": "cornstarch"},
+        {"qty": "1/4", "unit": "C", "item": "all purpose flour"},
+        {"qty": "1/2", "unit": "t", "item": "salt"},
+        {"qty": "1/2", "unit": "t", "item": "white pepper"},
+        {"qty": 1, "unit": "L", "item": "neutral oil", "prep": "for frying"}
+      ]
+    },
+    {
+      "group": "sauce",
+      "items": [
+        {"qty": 1, "unit": "C", "item": "orange juice", "prep": "fresh, about 3 oranges"},
+        {"qty": 1, "unit": "T", "item": "orange zest"},
+        {"qty": "1/4", "unit": "C", "item": "sugar"},
+        {"qty": 3, "unit": "T", "item": "rice vinegar"},
+        {"qty": 3, "unit": "T", "item": "soy sauce"},
+        {"qty": 1, "unit": "T", "item": "ginger", "prep": "grated"},
+        {"qty": 3, "item": "garlic cloves", "prep": "minced"},
+        {"qty": "1/2", "unit": "t", "item": "chili flakes"},
+        {"qty": 1, "unit": "T", "item": "cornstarch"},
+        {"qty": 2, "unit": "T", "item": "water"},
+        {"qty": 1, "unit": "t", "item": "sesame oil"},
+        {"qty": 2, "item": "scallions", "prep": "sliced, for garnish"},
+        {"qty": 1, "unit": "t", "item": "sesame seeds", "prep": "for garnish"}
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "chicken",
+      "directions": [
+        {
+          "step": "Whisk the egg and soy sauce in a bowl and toss with the chicken. In a second bowl, mix the cornstarch, flour, salt, and white pepper.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6]
+        },
+        {
+          "step": "Heat the oil to 350°F in a dutch oven. Dredge the chicken piece by piece, shaking off the excess, and fry in batches for 4-5 minutes until golden and crisp. Drain on a wire rack.",
+          "ingredients": [7]
+        },
+        "For extra crunch, fry a second time at 375°F for 1-2 minutes right before saucing."
+      ]
+    },
+    {
+      "group": "sauce",
+      "directions": [
+        {
+          "step": "Combine the orange juice, zest, sugar, vinegar, soy sauce, ginger, garlic, and chili flakes in a saucepan. Simmer 5 minutes.",
+          "ingredients": [0, 1, 2, 3, 4, 5, 6, 7]
+        },
+        {
+          "step": "Stir the cornstarch into the water and whisk into the sauce. Simmer 1 minute until glossy and thick enough to coat a spoon. Off the heat, stir in the sesame oil.",
+          "ingredients": [8, 9, 10]
+        },
+        {
+          "step": "Toss the fried chicken in the sauce just before serving. Top with scallions and sesame seeds.",
+          "ingredients": [11, 12]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    "DRAFT. Variables to test: double fry, cornstarch-only dredge, adding 2 T orange marmalade to the sauce, reducing the juice before adding the slurry."
+  ],
+  "created_at": "2026-10-22"
+}
