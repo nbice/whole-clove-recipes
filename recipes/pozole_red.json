@@ -1,0 +1,127 @@
+{
+  "title": "pozole (red)",
+  "description": "",
+  "category": "soups",
+  "tags": "pork, mexican, soup, hominy",
+  "prep_time": "",
+  "cook_time": "",
+  "inactive_time": "",
+  "total_time": "",
+  "yields": "",
+  "equipment": [
+    "dutch oven",
+    "blender",
+    "fine mesh strainer"
+  ],
+  "ingredients": [
+    {
+      "qty": 4,
+      "item": "guajillo chiles",
+      "prep": "dried"
+    },
+    {
+      "qty": 4,
+      "item": "ancho chiles",
+      "prep": "dried"
+    },
+    {
+      "qty": 2,
+      "unit": "T",
+      "item": "cooking oil",
+      "prep": "divided"
+    },
+    {
+      "qty": "2 1/2",
+      "unit": "C",
+      "item": "boiling water"
+    },
+    {
+      "qty": 2,
+      "unit": "lbs",
+      "item": "pork shoulder",
+      "prep": "cut into 1\" pieces"
+    },
+    {
+      "qty": 1,
+      "item": "onion",
+      "prep": "diced"
+    },
+    {
+      "qty": 4,
+      "unit": "t",
+      "item": "salt",
+      "prep": "divided"
+    },
+    {
+      "qty": 4,
+      "item": "garlic cloves",
+      "prep": "minced"
+    },
+    {
+      "qty": 2,
+      "unit": "t",
+      "item": "Mexican oregano",
+      "prep": "dried"
+    },
+    {
+      "qty": 2,
+      "unit": "t",
+      "item": "cumin"
+    },
+    {
+      "qty": 3,
+      "unit": "C",
+      "item": "chicken broth"
+    },
+    {
+      "qty": 58,
+      "unit": "oz",
+      "item": "hominy",
+      "prep": "drained and rinsed"
+    },
+    {
+      "item": "lime",
+      "prep": "for topping"
+    },
+    {
+      "item": "radish",
+      "prep": "for topping"
+    },
+    {
+      "item": "avocado",
+      "prep": "for topping"
+    },
+    {
+      "item": "diced onion",
+      "prep": "for topping"
+    }
+  ],
+  "directions": [
+    {
+      "step": "Sauté the chiles in half the oil in a dutch oven over medium heat for 2 minutes, stirring occasionally. Once fragrant, transfer to a metal bowl and cover with boiling water. Soak for 20 minutes.",
+      "ingredients": [0, 1, {"index": 2, "qty": 1, "unit": "T"}, 3]
+    },
+    {
+      "step": "Brown the pork in the dutch oven in batches. Set aside.",
+      "ingredients": [4]
+    },
+    {
+      "step": "Sauté the onion with the remaining oil and half of the salt until translucent (5-7 minutes). Add the garlic, oregano, and cumin, then sauté for 1-2 minutes until fragrant.",
+      "ingredients": [{"index": 2, "qty": 1, "unit": "T"}, 5, {"index": 6, "qty": 2, "unit": "t"}, 7, 8, 9]
+    },
+    {
+      "step": "Add the browned pork, then the broth, and bring to a boil. Reduce heat to low and simmer, covered, for 30 minutes.",
+      "ingredients": [10]
+    },
+    "Remove the stems and seeds from the soaked chiles and reserve the water. Add the chiles and water to a blender and blend until smooth. Strain through a fine mesh strainer and discard the skins.",
+    {
+      "step": "Add the chili liquid and remaining salt to the pot with the hominy. Simmer for 20 minutes.",
+      "ingredients": [{"index": 6, "qty": 2, "unit": "t"}, 11]
+    },
+    {
+      "step": "Serve topped with lime, radish, avocado, and diced onion.",
+      "ingredients": [12, 13, 14, 15]
+    }
+  ],
+  "created_at": "2026-12-01"
+}

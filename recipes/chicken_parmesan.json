@@ -1,0 +1,240 @@
+{
+  "title": "chicken parmesan",
+  "description": "",
+  "category": "mains",
+  "tags": "chicken, italian, pasta",
+  "prep_time": "",
+  "cook_time": "",
+  "inactive_time": "",
+  "total_time": "",
+  "yields": "2 servings",
+  "equipment": [
+    "meat thermometer",
+    "blowtorch (optional)"
+  ],
+  "ingredients": [
+    {
+      "group": "sauce",
+      "items": [
+        {
+          "qty": "1/4",
+          "item": "onion",
+          "prep": "diced"
+        },
+        {
+          "qty": 2,
+          "item": "garlic cloves",
+          "prep": "minced"
+        },
+        {
+          "qty": "1/2",
+          "unit": "t",
+          "item": "salt"
+        },
+        {
+          "qty": 1,
+          "unit": "T",
+          "item": "tomato paste"
+        },
+        {
+          "qty": 1,
+          "unit": "T",
+          "item": "oregano",
+          "prep": "dried"
+        },
+        {
+          "qty": 1,
+          "unit": "t",
+          "item": "thyme",
+          "prep": "dried"
+        },
+        {
+          "qty": 15,
+          "unit": "oz",
+          "item": "crushed tomatoes"
+        },
+        {
+          "qty": "1/2",
+          "unit": "C",
+          "item": "basil",
+          "prep": "fresh, chopped"
+        },
+        {
+          "qty": "1/2",
+          "unit": "t",
+          "item": "sugar"
+        }
+      ]
+    },
+    {
+      "group": "chicken",
+      "items": [
+        {
+          "qty": 1,
+          "item": "chicken breast"
+        },
+        {
+          "item": "vegetable oil",
+          "prep": "enough to shallow fry"
+        },
+        {
+          "qty": 1,
+          "unit": "C",
+          "item": "all purpose flour"
+        },
+        {
+          "qty": 2,
+          "unit": "t",
+          "item": "salt"
+        },
+        {
+          "qty": 1,
+          "unit": "t",
+          "item": "pepper",
+          "prep": "ground"
+        },
+        {
+          "qty": 1,
+          "unit": "t",
+          "item": "garlic powder"
+        },
+        {
+          "qty": "1/8",
+          "unit": "t",
+          "item": "cayenne powder"
+        },
+        {
+          "qty": 1,
+          "item": "egg"
+        },
+        {
+          "qty": 1,
+          "unit": "T",
+          "item": "milk"
+        },
+        {
+          "qty": 2,
+          "unit": "C",
+          "item": "panko breadcrumbs"
+        }
+      ]
+    },
+    {
+      "group": "pasta",
+      "items": [
+        {
+          "item": "water",
+          "prep": "for boiling"
+        },
+        {
+          "qty": 1,
+          "unit": "T",
+          "item": "salt",
+          "prep": "for the water"
+        },
+        {
+          "qty": 4,
+          "unit": "oz",
+          "item": "spaghetti noodles"
+        },
+        {
+          "qty": 1,
+          "unit": "T",
+          "item": "butter"
+        },
+        {
+          "item": "salt",
+          "prep": "to taste"
+        },
+        {
+          "item": "granulated garlic",
+          "prep": "to taste"
+        }
+      ]
+    },
+    {
+      "group": "assembly",
+      "items": [
+        {
+          "item": "pasta"
+        },
+        {
+          "item": "sauce"
+        },
+        {
+          "qty": 2,
+          "item": "chicken cutlets"
+        },
+        {
+          "qty": 4,
+          "unit": "oz",
+          "item": "mozzarella cheese",
+          "prep": "freshly shredded"
+        },
+        {
+          "qty": 2,
+          "unit": "oz",
+          "item": "parmesan cheese",
+          "prep": "freshly grated"
+        }
+      ]
+    }
+  ],
+  "directions": [
+    {
+      "group": "sauce",
+      "directions": [
+        {
+          "step": "Sauté the onion with salt until translucent (5-7 minutes), then add the garlic and sauté for 1 minute until fragrant.",
+          "ingredients": [0, 1, 2]
+        },
+        {
+          "step": "Add the tomato paste, oregano, and thyme, then sauté for another 1-2 minutes.",
+          "ingredients": [3, 4, 5]
+        },
+        {
+          "step": "Add the crushed tomatoes, basil, and sugar, then simmer until reduced by a third.",
+          "ingredients": [6, 7, 8]
+        }
+      ]
+    },
+    {
+      "group": "chicken",
+      "directions": [
+        {
+          "step": "While the sauce reduces, cut the chicken breast in half to make 2 cutlets. Fill a deep frying pan with enough oil to come about 1/2\" up the sides and heat over medium heat while you prep the chicken. The oil should be 350-375°F when you start frying.",
+          "ingredients": [0, 1]
+        },
+        {
+          "step": "Whisk together the flour, salt, pepper, garlic powder, and cayenne, then add to a deep baking dish. In a separate bowl, beat the egg with the milk. Add the panko to a separate deep baking dish. Dredge the chicken in the flour mixture, then the egg wash, and then the panko.",
+          "ingredients": [2, 3, 4, 5, 6, 7, 8, 9]
+        },
+        "Pan fry the chicken in the hot oil, flipping every 1-2 minutes, until golden brown and cooked through (145°F internal).",
+        "Place the cooked chicken on a wire rack in a 200°F oven until ready to plate."
+      ]
+    },
+    {
+      "group": "pasta",
+      "directions": [
+        {
+          "step": "Bring the water to a boil and add the salt. Cook the spaghetti until tender, then drain.",
+          "ingredients": [0, 1, 2]
+        },
+        {
+          "step": "Toss the noodles with the butter and season with salt and granulated garlic to taste.",
+          "ingredients": [3, 4, 5]
+        }
+      ]
+    },
+    {
+      "group": "assembly",
+      "directions": [
+        {
+          "step": "For each plate, top half of the noodles with a ladleful of sauce, then add 1 chicken cutlet and some mozzarella. Top with half of the remaining sauce, followed by half of the remaining mozzarella and parmesan. Optionally, melt the cheese with a blowtorch.",
+          "ingredients": [0, 1, 2, 3, 4]
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-01"
+}
