@@ -114,6 +114,25 @@ def format_ingredient(item, include_prep=True, text_transform=render_links):
     return text_transform(result)
 
 
+def format_ingredient_html(item):
+    """Ingredient line for the recipe page: bold quantity, item, then the prep in italics."""
+    if isinstance(item, str):
+        return render_links(item)
+    qty = ""
+    if item.get("qty") is not None:
+        qty += str(item["qty"])
+    if item.get("unit"):
+        qty += item["unit"]
+    html = f"<b>{qty}</b>" if qty else ""
+    if item.get("item"):
+        if html:
+            html += " "
+        html += render_links(item["item"])
+    if item.get("prep"):
+        html += f"<i>, {render_links(item['prep'])}</i>"
+    return html
+
+
 def format_step_ingredient(ingredients, ref):
     """Format an ingredient reference for display below a direction step.
 
@@ -138,7 +157,7 @@ def format_step_ingredient(ingredients, ref):
 def render_step(step, all_ingredients):
     """Render a single direction step, with optional ingredient list below."""
     if isinstance(step, str):
-        return f'                <li>{render_links(step)}</li>\n'
+        return f'                <li><p>{render_links(step)}</p></li>\n'
     text = render_links(step["step"])
     html = f'                <li>\n'
     html += f'                    <p>{text}</p>\n'
@@ -152,57 +171,59 @@ def render_step(step, all_ingredients):
 def render_recipe(r):
     html = '<article class="recipe">\n'
 
-    # Header
+    # Header: category, title, description, then the meta line
     html += '    <div class="recipe-header">\n'
     cat_slug = slugify(r["category"])
     html += f'        <a href="/{cat_slug}" class="recipe-category">{r["category"]}</a>\n'
     html += f'        <h1>{r["title"]}</h1>\n'
-    html += f'        <p class="description">{render_links(r["description"])}</p>\n'
-    html += '    </div>\n\n'
-
-    # Meta bar
-    html += '    <div class="recipe-meta">\n'
+    if r.get("description"):
+        html += f'        <p class="description">{render_links(r["description"])}</p>\n'
+    meta = []
     for label, key in [("Prep", "prep_time"), ("Cook", "cook_time"), ("Inactive", "inactive_time"), ("Total", "total_time"), ("Yields", "yields")]:
-        value = r.get(key, "")
-        if not value:
-            continue
-        html += '        <div class="meta-item">\n'
-        html += f'            <span class="meta-label">{label}</span>\n'
-        html += f'            <span class="meta-value">{value}</span>\n'
+        if r.get(key):
+            meta.append((label, r[key]))
+    if meta:
+        html += '        <div class="recipe-meta">\n'
+        for label, value in meta:
+            html += '            <div class="meta-item">\n'
+            html += f'                <span class="meta-label">{label}</span>\n'
+            html += f'                <span class="meta-value">{value}</span>\n'
+            html += '            </div>\n'
         html += '        </div>\n'
     html += '    </div>\n\n'
 
     html += '    <div class="recipe-body">\n'
 
-    # Equipment
-    if r.get("equipment"):
-        html += '        <section class="equipment">\n'
-        html += '            <h2>special equipment</h2>\n'
-        html += '            <ul>\n'
-        for item in r["equipment"]:
-            html += f'                <li>{render_links(item)}</li>\n'
-        html += '            </ul>\n'
-        html += '        </section>\n\n'
-
-    # Ingredients
-    if r.get("ingredients"):
-        html += '        <section class="ingredients">\n'
-        html += '            <h2>ingredients</h2>\n'
-        has_groups = any(isinstance(g, dict) and "group" in g for g in r["ingredients"])
-        if has_groups:
-            for group in r["ingredients"]:
-                if isinstance(group, dict) and "group" in group:
-                    html += f'            <h3>{group["group"]}</h3>\n'
-                    html += '            <ul>\n'
-                    for item in group["items"]:
-                        html += f'                <li>{format_ingredient(item)}</li>\n'
-                    html += '            </ul>\n'
-        else:
+    # Ingredients and equipment sit in a side column that the directions wrap around
+    if r.get("ingredients") or r.get("equipment"):
+        html += '        <div class="recipe-side">\n'
+        if r.get("ingredients"):
+            html += '        <section class="ingredients">\n'
+            html += '            <h2>ingredients</h2>\n'
+            has_groups = any(isinstance(g, dict) and "group" in g for g in r["ingredients"])
+            if has_groups:
+                for group in r["ingredients"]:
+                    if isinstance(group, dict) and "group" in group:
+                        html += f'            <h3>{group["group"]}</h3>\n'
+                        html += '            <ul>\n'
+                        for item in group["items"]:
+                            html += f'                <li>{format_ingredient_html(item)}</li>\n'
+                        html += '            </ul>\n'
+            else:
+                html += '            <ul>\n'
+                for item in r["ingredients"]:
+                    html += f'                <li>{format_ingredient_html(item)}</li>\n'
+                html += '            </ul>\n'
+            html += '        </section>\n'
+        if r.get("equipment"):
+            html += '        <section class="equipment">\n'
+            html += '            <h2>special equipment</h2>\n'
             html += '            <ul>\n'
-            for item in r["ingredients"]:
-                html += f'                <li>{format_ingredient(item)}</li>\n'
+            for item in r["equipment"]:
+                html += f'                <li>{render_links(item)}</li>\n'
             html += '            </ul>\n'
-        html += '        </section>\n\n'
+            html += '        </section>\n'
+        html += '        </div>\n\n'
 
     # Directions
     if r.get("directions"):
@@ -247,8 +268,9 @@ def render_recipe(r):
     return html
 
 
-def build_page(template, title, content, description, url, search_index_json="[]", jsonld=""):
+def build_page(template, title, content, description, url, search_index_json="[]", jsonld="", body_class=""):
     page = template.replace("{{title}}", title)
+    page = page.replace("{{body_class}}", body_class)
     page = page.replace("{{content}}", content)
     page = page.replace("{{description}}", escape_attr(description))
     page = page.replace("{{url}}", url)
@@ -406,29 +428,15 @@ def load_favorites():
 def _render_home_list(recipes_list, indent="            "):
     html = ""
     for r in recipes_list:
-        html += (
-            f'{indent}<li><a href="/{r["slug"]}">'
-            f'<span class="recipe-name">{r["title"]}</span>'
-            f'<span class="recipe-desc">{r.get("description", "")}</span>'
-            f'</a></li>\n'
-        )
+        html += f'{indent}<li><a href="/{r["slug"]}">{r["title"]}</a></li>\n'
     return html
 
 
-def _render_category_tiles(recipes, indent="        "):
-    by_cat = {}
-    for r in recipes:
-        by_cat.setdefault(r["category"], []).append(r)
-    html = f'{indent}<ul class="category-tiles">\n'
-    for cat in sorted(by_cat):
-        count = len(by_cat[cat])
-        noun = "recipe" if count == 1 else "recipes"
-        html += (
-            f'{indent}    <li><a href="/{slugify(cat)}">'
-            f'<span class="category-tile-name">{cat}</span>'
-            f'<span class="category-tile-count">{count} {noun}</span>'
-            f'</a></li>\n'
-        )
+def _render_category_links(recipes, indent="        "):
+    categories = sorted({r["category"] for r in recipes})
+    html = f'{indent}<ul class="category-links">\n'
+    for cat in categories:
+        html += f'{indent}    <li><a href="/{slugify(cat)}">{cat}</a></li>\n'
     html += f'{indent}</ul>\n'
     return html
 
@@ -446,29 +454,31 @@ def build_home(template, recipes, search_json="[]"):
     favorites = [by_slug[slug] for slug in load_favorites() if slug in by_slug]
 
     html = '<div class="home">\n'
-    html += '    <div class="recipe-index">\n'
-    html += '        <div class="home-lists">\n'
-    html += '            <div class="home-list">\n'
-    html += '                <h2>recently added</h2>\n'
-    html += '                <ul class="recipe-list">\n'
-    html += _render_home_list(recent, indent="                    ")
-    html += '                </ul>\n'
-    html += '            </div>\n'
-    if favorites:
-        html += '            <div class="home-list">\n'
-        html += "                <h2>featured</h2>\n"
-        html += '                <ul class="recipe-list">\n'
-        html += _render_home_list(favorites, indent="                    ")
-        html += '                </ul>\n'
-        html += '            </div>\n'
+    html += '    <div class="masthead"><h1>the whole clove</h1></div>\n'
+    html += '    <div class="home-lists">\n'
+    html += '        <div class="home-list">\n'
+    html += '            <h2>recently added</h2>\n'
+    html += '            <ul>\n'
+    html += _render_home_list(recent, indent="                ")
+    html += '            </ul>\n'
     html += '        </div>\n'
+    if favorites:
+        html += '        <div class="home-list">\n'
+        html += "            <h2>featured</h2>\n"
+        html += '            <ul>\n'
+        html += _render_home_list(favorites, indent="                ")
+        html += '            </ul>\n'
+        html += '        </div>\n'
+    html += '    </div>\n'
+    html += '    <div class="home-categories">\n'
     html += '        <h2>categories</h2>\n'
-    html += _render_category_tiles(recipes)
+    html += _render_category_links(recipes)
     html += '        <a class="more-link" href="/recipes">more recipes &rarr;</a>\n'
     html += '    </div>\n'
     html += '</div>\n'
 
-    return build_page(template, "The Whole Clove", html, SITE_TAGLINE, page_url("index.html"), search_json)
+    # The masthead is the wordmark on the home page, so the header hides its small one
+    return build_page(template, "The Whole Clove", html, SITE_TAGLINE, page_url("index.html"), search_json, body_class="home-page")
 
 
 def build_404(template, search_json="[]"):

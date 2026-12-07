@@ -15,22 +15,20 @@
     <meta name="twitter:card" content="summary">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..500&family=Outfit:wght@300;400;500&family=Old+Standard+TT:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="static/styles.css">
     {{jsonld}}
 </head>
-<body>
+<body class="{{body_class}}">
     <header>
         <nav>
             <a href="/" class="site-name">the whole clove</a>
-            <div class="nav-links">
-                <div class="search-wrapper">
-                    <input type="search" id="search-input" class="search-input"
-                           placeholder="search recipes..." autocomplete="off"
-                           aria-label="search recipes">
-                    <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
-                </div>
-                <a href="/recipes">recipes</a>
+            <a href="/recipes" class="nav-link">recipes</a>
+            <div class="search-wrapper">
+                <input type="search" id="search-input" class="search-input"
+                       placeholder="search recipes..." autocomplete="off"
+                       aria-label="search recipes">
+                <div id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden></div>
             </div>
         </nav>
     </header>
