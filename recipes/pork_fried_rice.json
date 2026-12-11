@@ -14,9 +14,9 @@
       "pre": "for frying"
     },
     {
-      "qty": "2",
+      "qty": 5,
       "unit": "C",
-      "item": "cooked rice",
+      "item": "cooked white rice",
       "prep": "1 day old is best"
     },
     {
@@ -36,7 +36,7 @@
       "prep": "minced"
     },
     {
-      "qty": 6,
+      "qty": 3,
       "unit": "g",
       "item": "crushed red pepper"
     },
@@ -51,12 +51,12 @@
       "item": "frozen peas and carrots"
     },
     {
-      "qty": 3,
+      "qty": 4,
       "unit": "T",
-      "item": "soy sauce"
+      "item": "low sodium soy sauce"
     },
     {
-      "qty": 2,
+      "qty": 3,
       "unit": "T",
       "item": "sesame oil"
     },
@@ -73,7 +73,7 @@
       "prep": "to taste"
     },
     {
-      "qty": 500,
+      "qty": 250,
       "unit": "g",
       "item": "pork",
       "prep": "cooked — I recommend [my smoked pork butt](recipes/smoked_pork_butt)"
