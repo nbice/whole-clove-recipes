@@ -662,9 +662,13 @@ nav {
   color: var(--accent);
 }
 
+/* The box starts level with the step's last line of text (one 21px × 1.6
+   line up) and pads back down, so next to the side column it takes that
+   line's left edge instead of dropping under the column on its own */
 .step-ingredients {
-  display: block;
-  margin-top: 8px;
+  display: flow-root;
+  margin-top: calc(-1.6 * 21px);
+  padding-top: calc(1.6 * 21px + 8px);
   font-family: var(--serif);
   font-style: italic;
   font-size: 17px;
