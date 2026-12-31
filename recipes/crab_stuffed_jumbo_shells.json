@@ -17,20 +17,19 @@
     {"qty": 100, "unit": "g", "item": "cremini mushrooms", "prep": "minced"},
     {"qty": 2, "unit": " cloves", "item": "garlic", "prep": "minced"},
     {"qty": 50, "unit": "g", "item": "unsalted butter"},
-    {"qty": "1/2", "unit": "t", "item": "salt"},
+    {"qty": "1/2", "unit": "t", "item": "salt", "prep": "plus more to taste"},
     {"qty": 425, "unit": "g", "item": "ricotta cheese", "prep": "whole milk"},
     {"qty": 30, "unit": "g", "item": "mozzarella cheese", "prep": "shredded"},
     {"qty": 60, "unit": "g", "item": "parmesan cheese", "prep": "grated"},
     {"qty": 1, "item": "egg"},
     {"qty": 35, "unit": "g", "item": "parsley", "prep": "finely chopped"},
-    {"qty": "1/4", "unit": "t", "item": "pepper", "prep": "white"},
+    {"qty": "1/4", "unit": "t", "item": "white pepper"},
     {"qty": 185, "unit": "g", "item": "crab meat", "prep": "cooked"},
-    {"qty": 1, "item": "lemon", "prep": "zest of"},
+    {"item": "zest of 1 lemon"},
     {"qty": 15, "unit": "g", "item": "shallot", "prep": "minced"},
     {"qty": 30, "unit": "g", "item": "flour"},
     {"qty": 180, "unit": "ml", "item": "champagne"},
-    {"qty": 120, "unit": "ml", "item": "heavy cream"},
-    {"item": "salt", "prep": "pinch"}
+    {"qty": 120, "unit": "ml", "item": "heavy cream"}
   ],
   "directions": [
     {
@@ -38,22 +37,22 @@
       "ingredients": [0]
     },
     {
-      "step": "In a small pan over medium heat, sauté the mushrooms with 1 clove of the garlic, 7g of the butter, and half of the salt until the mushrooms have reduced by half.",
+      "step": "In a small pan over medium heat, sauté the mushrooms with half of the garlic, 7g of butter, and 1/4t of salt until the mushrooms have reduced by half.",
       "ingredients": [1, {"index": 2, "qty": 1, "unit": " clove"}, {"index": 3, "qty": 7, "unit": "g"}, {"index": 4, "qty": "1/4", "unit": "t"}]
     },
     {
-      "step": "In a large mixing bowl, mix together the ricotta, mozzarella, half of the parmesan, egg, parsley, the rest of the salt, and pepper. Then fold in the crab, lemon zest, and sautéed mushrooms. Evenly distribute the filling among 28 cooled shells and place in a greased 9x13 baking dish, stuffing side up.",
+      "step": "In a large mixing bowl, mix together the ricotta, mozzarella, half of the parmesan, egg, parsley, another 1/4t of salt, and white pepper. Then fold in the crab, lemon zest, and sautéed mushrooms. Evenly distribute the filling among 28 cooled shells and place in a greased 9x13 baking dish, filling side up.",
       "ingredients": [5, 6, {"index": 7, "qty": 30, "unit": "g"}, 8, 9, {"index": 4, "qty": "1/4", "unit": "t"}, 10, 11, 12]
     },
     {
-      "step": "Add the rest of the butter to a medium sauce pot over medium heat. Once melted, add the other clove of garlic and the shallot. Sauté for 1 minute before whisking in the flour to form a thick paste. Continue to cook, stirring frequently, until the paste reaches a light brown color. Slowly add in the champagne while constantly whisking. Then add the cream and the pinch of salt while whisking until combined. Simmer for 2 minutes and then strain through a fine mesh strainer.",
-      "ingredients": [{"index": 3, "qty": 43, "unit": "g"}, {"index": 2, "qty": 1, "unit": " clove"}, 13, 14, 15, 16, 17]
+      "step": "Add the rest of the butter to a medium sauce pot over medium heat. Once melted, add the rest of the garlic and the shallot. Sauté for 1 minute before whisking in the flour to form a thick paste. Continue to cook, stirring frequently, until the paste reaches a light brown color. Slowly add in the champagne while constantly whisking. Then add the cream and salt to taste while whisking until combined. Simmer for 2 minutes and then strain through a fine mesh strainer.",
+      "ingredients": [{"index": 3, "qty": 43, "unit": "g"}, {"index": 2, "qty": 1, "unit": " clove"}, 13, 14, 15, 16, {"index": 4, "qty": null, "unit": ""}]
     },
     {
       "step": "Pour the sauce over all of the stuffed shells in the baking dish and top with the rest of the parmesan cheese.",
       "ingredients": [{"index": 7, "qty": 30, "unit": "g"}]
     },
-    "Bake at 350°F, covered, for 20 minutes, then another 20 minutes uncovered."
+    "Bake at 350°F in a preheated oven, covered with foil, for 20 minutes, then another 20 minutes uncovered."
   ],
   "notes": [
     "I boil the whole box of shells, expecting some to tear, and discard the torn ones. The filling can be spread a bit thinner to fill more shells if they'll fit in the baking dish."
